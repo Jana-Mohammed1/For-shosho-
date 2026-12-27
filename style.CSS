@@ -1,0 +1,541 @@
+
+/* =====================================
+   FIXFLOW INSPIRED ROMANTIC THEME
+===================================== */
+
+:root {
+    --lavender-bg: #F0EDF8;
+    --lavender-section: #E8E4F1;
+    --lavender-card: #F8F6FC;
+    --lavender-soft: #E7E1F2;
+    --lavender-medium: #BEB2DF;
+
+    --graphite: #292936;
+    --graphite-light: #41414F;
+
+    --purple: #9485BC;
+    --purple-dark: #78699F;
+
+    --text: #302F3B;
+    --muted: #777584;
+
+    --white: #FFFFFF;
+}
+
+/* =====================================
+   GENERAL
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'IBM Plex Sans Arabic', sans-serif;
+    background: var(--lavender-bg);
+    color: var(--text);
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* =====================================
+   HOME PAGE
+===================================== */
+
+.home-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 35px 20px;
+
+    background:
+        radial-gradient(
+            circle at 15% 20%,
+            rgba(190, 178, 223, 0.25),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 85% 80%,
+            rgba(190, 178, 223, 0.20),
+            transparent 35%
+        ),
+        var(--lavender-bg);
+}
+
+.home-content {
+    width: 100%;
+    max-width: 760px;
+    text-align: center;
+}
+
+.small-label {
+    display: block;
+
+    font-size: 11px;
+    letter-spacing: 3px;
+
+    color: var(--purple-dark);
+
+    font-weight: 600;
+
+    margin-bottom: 22px;
+}
+
+.home-title {
+    font-size: clamp(38px, 7vw, 58px);
+    font-weight: 600;
+
+    color: var(--graphite);
+
+    margin-bottom: 15px;
+}
+
+.home-title span {
+    color: var(--purple);
+}
+
+.home-description {
+    font-size: 15px;
+    color: var(--muted);
+
+    margin-bottom: 48px;
+
+    font-weight: 300;
+}
+
+/* =====================================
+   HOME CARDS
+===================================== */
+
+.home-cards {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 22px;
+
+    max-width: 610px;
+
+    margin: auto;
+}
+
+.choice-card {
+    position: relative;
+
+    min-height: 205px;
+
+    border-radius: 22px;
+
+    padding: 32px 22px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--lavender-card);
+
+    border: 1px solid rgba(148, 133, 188, 0.18);
+
+    box-shadow:
+        0 8px 25px rgba(41, 41, 54, 0.035);
+
+    transition: 0.3s ease;
+}
+
+.card-icon {
+    width: 52px;
+    height: 52px;
+
+    border-radius: 17px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--lavender-soft);
+
+    color: var(--purple-dark);
+
+    font-size: 27px;
+
+    margin-bottom: 17px;
+}
+
+.choice-card h2 {
+    font-size: 22px;
+
+    font-weight: 600;
+
+    color: var(--graphite);
+
+    margin-bottom: 8px;
+}
+
+.choice-card p {
+    font-size: 13px;
+
+    color: var(--muted);
+
+    font-weight: 300;
+}
+
+/* Love card stays still */
+
+.love-card {
+    cursor: default;
+}
+
+/* Message card is clickable */
+
+.message-card {
+    cursor: pointer;
+}
+
+.message-card:hover {
+    transform: translateY(-7px);
+
+    border-color: var(--lavender-medium);
+
+    box-shadow:
+        0 15px 35px rgba(41, 41, 54, 0.08);
+}
+
+.card-arrow {
+    position: absolute;
+
+    bottom: 18px;
+    left: 20px;
+
+    font-size: 20px;
+
+    color: var(--purple);
+}
+
+/* =====================================
+   HOME FOOTER
+===================================== */
+
+.home-footer,
+.message-footer {
+    margin-top: 55px;
+
+    font-size: 10px;
+
+    letter-spacing: 3px;
+
+    color: var(--purple-dark);
+
+    opacity: 0.75;
+}
+
+/* =====================================
+   MESSAGE PAGE
+===================================== */
+
+.message-page {
+    min-height: 100vh;
+
+    padding: 35px 20px 60px;
+
+    background:
+        radial-gradient(
+            circle at 90% 10%,
+            rgba(190, 178, 223, 0.22),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 10% 60%,
+            rgba(190, 178, 223, 0.18),
+            transparent 30%
+        ),
+        var(--lavender-bg);
+}
+
+.message-container {
+    max-width: 760px;
+
+    margin: auto;
+
+    text-align: center;
+}
+
+/* =====================================
+   BACK LINK
+===================================== */
+
+.back-link {
+    display: flex;
+
+    align-items: center;
+    justify-content: flex-start;
+
+    gap: 9px;
+
+    width: fit-content;
+
+    margin-bottom: 45px;
+
+    color: var(--muted);
+
+    font-size: 13px;
+
+    transition: 0.2s ease;
+}
+
+.back-link:hover {
+    color: var(--purple-dark);
+}
+
+.back-link span {
+    font-size: 19px;
+}
+
+/* =====================================
+   MESSAGE HEADING
+===================================== */
+
+.message-heading {
+    font-size: clamp(25px, 5vw, 36px);
+
+    font-weight: 600;
+
+    color: var(--graphite);
+
+    margin-bottom: 12px;
+}
+
+.message-heading span {
+    color: var(--purple);
+}
+
+.message-subtitle {
+    color: var(--muted);
+
+    font-size: 14px;
+
+    font-weight: 300;
+}
+
+/* =====================================
+   BOUQUET
+===================================== */
+
+.bouquet-container {
+    width: 100%;
+
+    max-width: 410px;
+
+    margin: 5px auto 5px;
+
+    padding: 5px;
+}
+
+.bouquet-container svg {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    overflow: visible;
+
+    filter:
+        drop-shadow(
+            0 12px 12px rgba(70, 55, 85, 0.08)
+        );
+}
+
+/* =====================================
+   LETTER CARD
+===================================== */
+
+.letter-card {
+    position: relative;
+
+    background: var(--lavender-card);
+
+    border: 1px solid rgba(148, 133, 188, 0.20);
+
+    border-radius: 24px;
+
+    padding: 38px 35px;
+
+    text-align: right;
+
+    box-shadow:
+        0 12px 35px rgba(41, 41, 54, 0.045);
+}
+
+.letter-decoration {
+    position: absolute;
+
+    top: 19px;
+    left: 23px;
+
+    color: var(--purple);
+
+    font-size: 24px;
+
+    opacity: 0.7;
+}
+
+.letter-card h2 {
+    font-size: 21px;
+
+    color: var(--graphite);
+
+    font-weight: 600;
+
+    margin-bottom: 28px;
+
+    line-height: 1.8;
+}
+
+/* =====================================
+   LETTER TEXT
+===================================== */
+
+.letter-text {
+    font-size: 15px;
+
+    line-height: 2.35;
+
+    font-weight: 300;
+
+    color: #555361;
+}
+
+.letter-text p {
+    margin-bottom: 22px;
+}
+
+.letter-ending {
+    margin-top: 32px;
+
+    padding-top: 25px;
+
+    border-top: 1px solid var(--lavender-soft);
+
+    text-align: center;
+
+    font-size: 15px;
+
+    line-height: 2.2;
+
+    color: var(--graphite);
+
+    font-weight: 400;
+}
+
+.letter-ending span {
+    display: block;
+
+    margin-top: 10px;
+
+    font-size: 23px;
+
+    font-weight: 600;
+
+    color: var(--purple-dark);
+}
+
+/* =====================================
+   MESSAGE FOOTER
+===================================== */
+
+.message-footer {
+    margin-top: 38px;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 600px) {
+
+    .home-page {
+        padding: 25px 18px;
+    }
+
+    .home-description {
+        margin-bottom: 35px;
+    }
+
+    .home-cards {
+        grid-template-columns: 1fr;
+
+        gap: 15px;
+
+        max-width: 380px;
+    }
+
+    .choice-card {
+        min-height: 155px;
+
+        padding: 22px;
+    }
+
+    .card-icon {
+        width: 45px;
+        height: 45px;
+
+        font-size: 23px;
+
+        margin-bottom: 10px;
+    }
+
+    .choice-card h2 {
+        font-size: 20px;
+    }
+
+    .home-footer {
+        margin-top: 38px;
+    }
+
+    .message-page {
+        padding: 25px 16px 40px;
+    }
+
+    .back-link {
+        margin-bottom: 35px;
+    }
+
+    .bouquet-container {
+        max-width: 340px;
+    }
+
+    .letter-card {
+        padding: 30px 22px;
+        border-radius: 20px;
+    }
+
+    .letter-card h2 {
+        font-size: 19px;
+        margin-bottom: 22px;
+    }
+
+    .letter-text {
+        font-size: 14px;
+        line-height: 2.2;
+    }
+
+    .letter-ending {
+        font-size: 14px;
+    }
+
+    .letter-ending span {
+        font-size: 21px;
+    }
+}
